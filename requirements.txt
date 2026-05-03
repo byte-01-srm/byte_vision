@@ -1,0 +1,10 @@
+# Intel RealSense (install matching wheel for your platform from Intel if pip fails)
+numpy
+opencv-python
+pyrealsense2
+ultralytics
+face_recognition
+SpeechRecognition
+pyttsx3
+google-generativeai
+python-dotenv
